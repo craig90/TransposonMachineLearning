@@ -21,8 +21,6 @@ df_test_set = pd.read_csv(
     "LSTMDataSets/FINAL_tester_with_targets.csv"
 )
 
-# df_train_data = pd.DataFrame(columns=['TE_Order', "Train_Mean_Length", "Train_Median_Length"])
-# df_test_data = pd.DataFrame(columns=['TE_Order', "Test_Mean_Length", "Test_Median_Length"])
 train_data = []
 test_data = []
 
@@ -44,6 +42,6 @@ df_test_data = pd.DataFrame(test_data)
 print(df_train_data)
 print(df_test_data)
 
+# view differences in lengths side by side
 df_merged = pd.merge(df_train_data, df_test_data, on="TE_Order", how="inner")
 print(df_merged)
-
